@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Abhishek Manoj 👋
 
-<!--
-**abhishek-manoj-dev/abhishek-manoj-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer at DentCare Dental Lab, Kerala, India.
 
-Here are some ideas to get you started:
+Most of my work is with Python, Django, React and SQL — building web applications and data-driven tools. These days I'm also learning and building with AI, LLMs and RAG, and I do data analysis/reporting with Pandas and Power BI.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I work with
+- **Languages:** Python, JavaScript, SQL
+- **Backend:** Django, Flask, REST APIs
+- **Frontend:** React.js, HTML, CSS
+- **Data:** Pandas, Microsoft SQL Server, Power BI, Excel
+- **AI:** LLM integration, RAG-based systems, AI automation
+
+## Currently
+- 🔭 Working as a Software Engineer at DentCare Dental Lab
+- 🌱 Learning more about LLMs, RAG and AI applications
+- 🎓 BTech in Computer Science, APJ Abdul Kalam Technological University (KTU)
+- 💼 Open to software, Python, AI and data roles — remote worldwide and relocation abroad
+
+## Connect with me
+- LinkedIn: https://www.linkedin.com/in/abhishek-manoj-918495448/
+
+Thanks for visiting my profile!
