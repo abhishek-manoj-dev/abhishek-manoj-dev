@@ -29,7 +29,7 @@ B.Tech, Computer Science and Engineering — Jaibharath College of Management an
 
 ## Links
 
-- Portfolio: https://abhishek-manoj-dev.github.io/
+- Portfolio: https://abhishek-manoj-portfolio.workspace-702119.chatgpt.site
 - LinkedIn: https://www.linkedin.com/in/abhishek-manoj-918495448/
 - Email: abhishekedasseriyil@gmail.com
 
